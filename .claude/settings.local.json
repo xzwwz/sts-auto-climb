@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(opencode init:*)",
+      "Bash(openspec init:*)",
+      "Bash(find . -name *.md -o -name *.json -o -name *.ts -o -name *.js)",
+      "WebSearch",
+      "Bash(openspec new:*)",
+      "Bash(openspec status:*)",
+      "Bash(openspec instructions:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
